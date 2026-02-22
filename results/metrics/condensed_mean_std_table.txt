@@ -1,0 +1,11 @@
+Condensed performance table (mean±std over seeds) by model and split
+
+- efficientnet_b0 @ train80 (n=2): Acc 0.9875±0.0039, F1-macro 0.9875±0.0039, F1-weighted 0.9875±0.0039, ECE 0.0092±0.0002, Latency 10.59±0.40 ms, ValLoss 0.0285±0.0120
+- densenet121 @ train80 (n=2): Acc 0.9840±0.0000, F1-macro 0.9840±0.0000, F1-weighted 0.9840±0.0000, ECE 0.0083±0.0000, Latency 16.06±0.09 ms, ValLoss 0.0277±0.0008
+- resnet50 @ train80 (n=2): Acc 0.9833±0.0010, F1-macro 0.9833±0.0010, F1-weighted 0.9833±0.0010, ECE 0.0095±0.0056, Latency 6.30±0.15 ms, ValLoss 0.0256±0.0062
+- efficientnet_b0 @ train85 (n=2): Acc 0.9870±0.0000, F1-macro 0.9870±0.0000, F1-weighted 0.9870±0.0000, ECE 0.0070±0.0002, Latency 10.47±0.04 ms, ValLoss 0.0460±0.0012
+- densenet121 @ train85 (n=2): Acc 0.9852±0.0013, F1-macro 0.9852±0.0013, F1-weighted 0.9852±0.0013, ECE 0.0069±0.0007, Latency 16.48±0.46 ms, ValLoss 0.0462±0.0032
+- resnet50 @ train85 (n=2): Acc 0.9833±0.0000, F1-macro 0.9833±0.0000, F1-weighted 0.9833±0.0000, ECE 0.0084±0.0035, Latency 6.40±0.09 ms, ValLoss 0.0610±0.0001
+- efficientnet_b0 @ train90 (n=2): Acc 0.9896±0.0010, F1-macro 0.9896±0.0010, F1-weighted 0.9896±0.0010, ECE 0.0059±0.0003, Latency 10.55±0.32 ms, ValLoss 0.0396±0.0075
+- densenet121 @ train90 (n=2): Acc 0.9854±0.0010, F1-macro 0.9854±0.0010, F1-weighted 0.9854±0.0010, ECE 0.0064±0.0011, Latency 16.17±0.02 ms, ValLoss 0.0451±0.0152
+- resnet50 @ train90 (n=2): Acc 0.9833±0.0059, F1-macro 0.9833±0.0059, F1-weighted 0.9833±0.0059, ECE 0.0064±0.0030, Latency 6.52±0.05 ms, ValLoss 0.0586±0.0321

@@ -1,0 +1,28 @@
+Run: densenet121_train80_seed0
+
+Clinical interpretation guide (generic):
+  • False negatives (FN): missed cases — can delay treatment, worsen outcomes, or lead to inappropriate reassurance.
+  • False positives (FP): false alarms — can trigger unnecessary imaging/biopsy, anxiety, cost, and clinician workload.
+  • Sensitivity/Recall highlights FN risk; Specificity highlights FP burden.
+
+Per-class FN/FP burden (counts and rates):
+
+Highest false-negative risk (prioritize improving sensitivity):
+  - meningioma: FN=8 (FN rate=0.022), Sensitivity=0.978, Precision=0.978
+  - notumor: FN=6 (FN rate=0.017), Sensitivity=0.983, Precision=0.994
+  - glioma: FN=5 (FN rate=0.014), Sensitivity=0.986, Precision=0.973
+
+Highest false-positive burden (prioritize improving specificity/precision):
+  - glioma: FP=10 (FP rate=0.009), Specificity=0.991, Precision=0.973
+  - meningioma: FP=8 (FP rate=0.007), Specificity=0.993, Precision=0.978
+  - pituitary: FP=3 (FP rate=0.003), Specificity=0.997, Precision=0.992
+
+Practical next steps if FN is the main clinical concern:
+  • Tune decision thresholds per class (or use cost-sensitive loss) to push up sensitivity where needed.
+  • Use calibration (ECE/Brier) + confidence filtering to flag uncertain cases for human review.
+  • Review misclassified FN examples with Grad-CAM to detect systematic failure modes (e.g., small lesions, artifacts).
+
+Practical next steps if FP is the main clinical concern:
+  • Improve specificity via better augmentation, hard-negative mining, or a second-stage classifier.
+  • Calibrate probabilities and apply abstention (defer-to-radiologist) when confidence is low.
+  • Check data leakage / label noise, especially if one class is visually similar to others.

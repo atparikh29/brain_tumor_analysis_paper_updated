@@ -1,0 +1,231 @@
+ Using Colab cache for faster access to the 'brain-tumor-mri-dataset' dataset.
+/usr/local/lib/python3.12/dist-packages/torch/backends/__init__.py:46: UserWarning: Please use the new API settings to control TF32 behavior, such as torch.backends.cudnn.conv.fp32_precision = 'tf32' or torch.backends.cuda.matmul.fp32_precision = 'ieee'. Old settings, e.g, torch.backends.cuda.matmul.allow_tf32 = True, torch.backends.cudnn.allow_tf32 = True, allowTF32CuDNN() and allowTF32CuBLAS() will be deprecated after Pytorch 2.9. Please see https://pytorch.org/docs/main/notes/cuda.html#tensorfloat-32-tf32-on-ampere-and-later-devices (Triggered internally at /pytorch/aten/src/ATen/Context.cpp:80.)
+  self.setter(val)
+
+=== RUN: resnet50_train80_seed0 on device=cuda ===
+Downloading: "https://download.pytorch.org/models/resnet50-11ad3fa6.pth" to /root/.cache/torch/hub/checkpoints/resnet50-11ad3fa6.pth
+100%|██████████| 97.8M/97.8M [00:00<00:00, 217MB/s]
+- Epoch: 0
+- Epoch: 1
+- Epoch: 2
+- Epoch: 3
+- Epoch: 4
+- Epoch: 5
+- Epoch: 6
+- Epoch: 7
+- Epoch: 8
+- Epoch: 9
+    -> Incorrect Predictions: 23 out of 1440 images
+
+=== RUN: densenet121_train80_seed0 on device=cuda ===
+Downloading: "https://download.pytorch.org/models/densenet121-a639ec97.pth" to /root/.cache/torch/hub/checkpoints/densenet121-a639ec97.pth
+100%|██████████| 30.8M/30.8M [00:00<00:00, 184MB/s]
+- Epoch: 0
+- Epoch: 1
+- Epoch: 2
+- Epoch: 3
+- Epoch: 4
+- Epoch: 5
+- Epoch: 6
+- Epoch: 7
+- Epoch: 8
+- Epoch: 9
+    -> Incorrect Predictions: 23 out of 1440 images
+
+=== RUN: efficientnet_b0_train80_seed0 on device=cuda ===
+Downloading: "https://download.pytorch.org/models/efficientnet_b0_rwightman-7f5810bc.pth" to /root/.cache/torch/hub/checkpoints/efficientnet_b0_rwightman-7f5810bc.pth
+100%|██████████| 20.5M/20.5M [00:00<00:00, 47.2MB/s]
+- Epoch: 0
+- Epoch: 1
+- Epoch: 2
+- Epoch: 3
+- Epoch: 4
+- Epoch: 5
+- Epoch: 6
+- Epoch: 7
+- Epoch: 8
+- Epoch: 9
+    -> Incorrect Predictions: 14 out of 1440 images
+
+=== RUN: resnet50_train85_seed0 on device=cuda ===
+- Epoch: 0
+- Epoch: 1
+- Epoch: 2
+- Epoch: 3
+- Epoch: 4
+- Epoch: 5
+- Epoch: 6
+    -> Incorrect Predictions: 18 out of 1080 images
+
+=== RUN: densenet121_train85_seed0 on device=cuda ===
+- Epoch: 0
+- Epoch: 1
+- Epoch: 2
+- Epoch: 3
+- Epoch: 4
+- Epoch: 5
+- Epoch: 6
+    -> Incorrect Predictions: 17 out of 1080 images
+
+=== RUN: efficientnet_b0_train85_seed0 on device=cuda ===
+- Epoch: 0
+- Epoch: 1
+- Epoch: 2
+- Epoch: 3
+- Epoch: 4
+- Epoch: 5
+- Epoch: 6
+- Epoch: 7
+    -> Incorrect Predictions: 14 out of 1080 images
+
+=== RUN: resnet50_train90_seed0 on device=cuda ===
+- Epoch: 0
+- Epoch: 1
+- Epoch: 2
+- Epoch: 3
+- Epoch: 4
+- Epoch: 5
+- Epoch: 6
+- Epoch: 7
+- Epoch: 8
+- Epoch: 9
+- Epoch: 10
+    -> Incorrect Predictions: 9 out of 720 images
+
+=== RUN: densenet121_train90_seed0 on device=cuda ===
+- Epoch: 0
+- Epoch: 1
+- Epoch: 2
+- Epoch: 3
+- Epoch: 4
+- Epoch: 5
+- Epoch: 6
+- Epoch: 7
+- Epoch: 8
+    -> Incorrect Predictions: 10 out of 720 images
+
+=== RUN: efficientnet_b0_train90_seed0 on device=cuda ===
+- Epoch: 0
+- Epoch: 1
+- Epoch: 2
+- Epoch: 3
+- Epoch: 4
+- Epoch: 5
+- Epoch: 6
+- Epoch: 7
+- Epoch: 8
+- Epoch: 9
+    -> Incorrect Predictions: 7 out of 720 images
+
+=== RUN: resnet50_train80_seed1 on device=cuda ===
+- Epoch: 0
+- Epoch: 1
+- Epoch: 2
+- Epoch: 3
+- Epoch: 4
+- Epoch: 5
+- Epoch: 6
+- Epoch: 7
+    -> Incorrect Predictions: 25 out of 1440 images
+
+=== RUN: densenet121_train80_seed1 on device=cuda ===
+- Epoch: 0
+- Epoch: 1
+- Epoch: 2
+- Epoch: 3
+- Epoch: 4
+- Epoch: 5
+- Epoch: 6
+- Epoch: 7
+- Epoch: 8
+- Epoch: 9
+- Epoch: 10
+    -> Incorrect Predictions: 23 out of 1440 images
+
+=== RUN: efficientnet_b0_train80_seed1 on device=cuda ===
+- Epoch: 0
+- Epoch: 1
+- Epoch: 2
+- Epoch: 3
+- Epoch: 4
+- Epoch: 5
+- Epoch: 6
+- Epoch: 7
+- Epoch: 8
+- Epoch: 9
+- Epoch: 10
+    -> Incorrect Predictions: 22 out of 1440 images
+
+=== RUN: resnet50_train85_seed1 on device=cuda ===
+- Epoch: 0
+- Epoch: 1
+- Epoch: 2
+- Epoch: 3
+- Epoch: 4
+- Epoch: 5
+- Epoch: 6
+- Epoch: 7
+    -> Incorrect Predictions: 18 out of 1080 images
+
+=== RUN: densenet121_train85_seed1 on device=cuda ===
+- Epoch: 0
+- Epoch: 1
+- Epoch: 2
+- Epoch: 3
+- Epoch: 4
+- Epoch: 5
+- Epoch: 6
+- Epoch: 7
+- Epoch: 8
+- Epoch: 9
+- Epoch: 10
+- Epoch: 11
+    -> Incorrect Predictions: 15 out of 1080 images
+
+=== RUN: efficientnet_b0_train85_seed1 on device=cuda ===
+- Epoch: 0
+- Epoch: 1
+- Epoch: 2
+- Epoch: 3
+- Epoch: 4
+- Epoch: 5
+- Epoch: 6
+- Epoch: 7
+- Epoch: 8
+    -> Incorrect Predictions: 14 out of 1080 images
+
+=== RUN: resnet50_train90_seed1 on device=cuda ===
+- Epoch: 0
+- Epoch: 1
+- Epoch: 2
+- Epoch: 3
+- Epoch: 4
+- Epoch: 5
+    -> Incorrect Predictions: 15 out of 720 images
+
+=== RUN: densenet121_train90_seed1 on device=cuda ===
+- Epoch: 0
+- Epoch: 1
+- Epoch: 2
+- Epoch: 3
+- Epoch: 4
+- Epoch: 5
+- Epoch: 6
+- Epoch: 7
+    -> Incorrect Predictions: 11 out of 720 images
+
+=== RUN: efficientnet_b0_train90_seed1 on device=cuda ===
+- Epoch: 0
+- Epoch: 1
+- Epoch: 2
+- Epoch: 3
+- Epoch: 4
+- Epoch: 5
+- Epoch: 6
+- Epoch: 7
+- Epoch: 8
+- Epoch: 9
+- Epoch: 10
+    -> Incorrect Predictions: 8 out of 720 images
+
+Done.
