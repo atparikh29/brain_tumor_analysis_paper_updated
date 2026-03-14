@@ -104,7 +104,7 @@ def overlay_cam(img_pil: Image.Image, cam: np.ndarray, alpha: float = 0.5) -> np
 
 st.set_page_config(page_title="Brain Tumor AI Multi-Model", layout="wide")
 
-st.title("🧠 Multi-Model Brain Tumor Analysis")
+st.title("Multi-Model Brain Tumor Analysis")
 st.markdown("""
 Compare how different models (**DenseNet, EfficientNet, ResNet**) classify and visualize the same MRI scans.
 """)
